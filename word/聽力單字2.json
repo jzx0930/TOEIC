@@ -36,31 +36,18 @@
     "sylKK": "rɪ·ˈzʌlt"
   },
   {
-    "word": "satisfaction",
-    "kk": "[ˌsætəˈsfækʃən]",
-    "translation": "滿意、滿足",
-    "part_of_speech": "n.",
-    "note": "多益客戶服務與產品反饋情境。常見搭配：customer satisfaction (客戶滿意度)、satisfaction survey (滿意度調查)。動詞為 satisfy，形容詞為 satisfactory。",
-    "sylWord": "sat·is·fac·tion",
-    "sylKK": "ˌsæ·tə·ˈsfæk·ʃən"
+    "word": "satisfaction survey",
+    "kk": "[ˌsætɪsˈfækʃən ˈsɝve]",
+    "translation": "滿意度調查",
+    "part_of_speech": "n. phr.",
+    "note": "多益客戶服務與產品回饋情境。例：the result of the satisfaction survey（滿意度調查結果）。常見搭配：customer satisfaction survey、conduct／fill out a survey（進行／填寫調查）。survey 近 questionnaire；satisfaction 的動詞 satisfy、形容詞 satisfied／satisfactory。"
   },
   {
-    "word": "survey",
-    "kk": "[sɚˈve]",
-    "translation": "調查、意見調查",
-    "part_of_speech": "n.",
-    "note": "多益市場營銷、客訴與人事回饋情境。常見搭配：conduct a survey (進行調查)、respond to a survey (填寫調查)。同義詞：questionnaire。",
-    "sylWord": "sur·vey",
-    "sylKK": "sɚ·ˈve"
-  },
-  {
-    "word": "press",
-    "kk": "[ˈprɛs]",
-    "translation": "媒體、新聞界",
-    "part_of_speech": "n.",
-    "note": "多益公關與行銷發表會情境。常見搭配：press release (新聞稿)、press conference (記者會)。",
-    "sylWord": "press",
-    "sylKK": "ˈprɛs"
+    "word": "press conference",
+    "kk": "[ˈprɛs ˌkɑnfərəns]",
+    "translation": "記者會",
+    "part_of_speech": "n. phr.",
+    "note": "多益公關與產品發表情境。hold／attend a press conference（舉行／出席記者會）。press 指「媒體、新聞界」，相關：press release（新聞稿）。"
   },
   {
     "word": "scheduled",
@@ -72,12 +59,11 @@
     "sylKK": "ˈskɛ·dʒʊld"
   },
   {
-    "word": "held on",
-    "kk": "[hɛld ɑn]",
-    "translation": "舉辦於（特定日期）",
+    "word": "be held",
+    "kk": "[bi hɛld]",
+    "translation": "舉行、舉辦",
     "part_of_speech": "v. phr.",
-    "note": "多益活動與商務會議情境。原型為 hold on，在多益中常用被動態 be held on/at/in 表示會議或展覽在何時/何地舉辦。",
-    "sylWord": "hel·d on"
+    "note": "hold（舉辦）的被動用法，多益活動／會議通知必考。be held on + 日期、be held at／in + 地點。例：The press conference is scheduled to be held on the first of next month. 近 take place。注意 hold on 是「稍等」，意思不同。"
   },
   {
     "word": "head of management",
@@ -289,14 +275,6 @@
     "sylKK": "ˈste·ʃə·ˌnɛ·ri"
   },
   {
-    "word": "their shift",
-    "kk": "[ðɛr ʃɪft]",
-    "translation": "他們的輪班、班次",
-    "part_of_speech": "n. phr.",
-    "note": "多益工廠生產、客服排班情境。shift 指「輪班的時間」。常見搭配：work a shift (值班)、finish a shift (下班)、night shift (夜班)。",
-    "sylWord": "their· shift"
-  },
-  {
     "word": "took off",
     "kk": "[tʊk ɔf]",
     "translation": "脫下（衣物）；起飛；休假",
@@ -412,22 +390,11 @@
     "sylKK": "ˈwaɪ·rɪŋ"
   },
   {
-    "word": "electricity",
-    "kk": "[ɪˌlɛkˈtrɪsəti]",
-    "translation": "電、電力",
-    "part_of_speech": "n.",
-    "note": "多益辦公營運與公共設施情境。常見搭配：electricity bill (電費帳單)、electricity consumption (耗電量)。",
-    "sylWord": "elec·tric·i·ty",
-    "sylKK": "ɪ·ˌlɛk·ˈtrɪ·sə·ti"
-  },
-  {
-    "word": "bill",
-    "kk": "[ˈbɪl]",
-    "translation": "帳單；法案",
-    "part_of_speech": "n.",
-    "note": "多益日常行政、餐飲、金融情境。常見搭配：pay a bill (付帳單)、utility bill (水電瓦斯費帳單)。",
-    "sylWord": "bill",
-    "sylKK": "ˈbɪl"
+    "word": "electricity bill",
+    "kk": "[ɪˌlɛkˈtrɪsətɪ ˌbɪl]",
+    "translation": "電費帳單",
+    "part_of_speech": "n. phr.",
+    "note": "多益辦公營運與公共費用情境。pay the electricity bill（繳電費）、utility bill（水電瓦斯帳單）、phone bill（電話費帳單）。相關：electricity consumption（耗電量）。bill 另有「法案」義。"
   },
   {
     "word": "substantial",
@@ -605,12 +572,13 @@
     "sylKK": "ɪ·ˈnʌf"
   },
   {
-    "word": "to meet",
-    "kk": "[tu mit]",
-    "translation": "以滿足、以達到（標準/需求）",
-    "part_of_speech": "v. phr.",
-    "note": "多益經典用法，meet 在此不作「遇見」，而作「滿足、符合」。常見搭配：meet the orders (滿足訂單需求)、meet the deadline (趕上截止日期)。",
-    "sylWord": "to ·meet"
+    "word": "meet",
+    "kk": "[ˈmit]",
+    "translation": "滿足、符合（需求／期限）、遇見",
+    "part_of_speech": "v.",
+    "note": "多益經典用法：meet 不只是「遇見」，更常考「滿足、符合」。meet the orders（應付訂單量）、meet the deadline（趕上期限）、meet the requirements／needs（符合要求／需求）。近 satisfy、fulfill。",
+    "sylKK": "ˈmit",
+    "sylWord": "meet"
   },
   {
     "word": "orders",

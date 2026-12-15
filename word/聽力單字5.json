@@ -280,13 +280,11 @@
     "sylWord": "board·ing"
   },
   {
-    "word": "least",
-    "kk": "[ˈlist]",
-    "translation": "最少的、最小的",
-    "part_of_speech": "adj. / adv.",
-    "note": "常用搭配：at least（至少）、last but not least（最後但同樣重要的）。",
-    "sylKK": "ˈlist",
-    "sylWord": "least"
+    "word": "at least",
+    "kk": "[æt list]",
+    "translation": "至少",
+    "part_of_speech": "phr.",
+    "note": "多益數量／時間片語。at least 30 minutes（至少 30 分鐘）、at least three days before（至少三天前）。反 at most（最多）。相關：last but not least（最後但同樣重要的）。"
   },
   {
     "word": "terrible",

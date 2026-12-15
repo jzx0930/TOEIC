@@ -107,12 +107,11 @@
     "sylWord": "ta·ke· off"
   },
   {
-    "word": "inter bank transfer",
-    "kk": "[ˌɪntɚ bæŋk ˈtrænsfɝ]",
+    "word": "interbank transfer",
+    "kk": "[ˈɪntɚˌbæŋk ˈtrænsfɝ]",
     "translation": "跨行轉帳",
-    "part_of_speech": "n.",
-    "note": "金融情境常見，inter- 有「之間」的意思。",
-    "sylWord": "in·ter bank trans·fer"
+    "part_of_speech": "n. phr.",
+    "note": "多益金融情境。inter-（之間）+ bank，是一個字，不拆成 inter bank；也寫作 inter-bank transfer。常見搭配：interbank transfer service（跨行轉帳服務）、transfer fee（轉帳手續費）。相關：wire transfer（電匯）。"
   },
   {
     "word": "assembled",
@@ -165,14 +164,6 @@
     "sylWord": "pho·tog·ra·phy con·test"
   },
   {
-    "word": "promote our",
-    "kk": "[prəˈmot aʊr]",
-    "translation": "推廣我們的...",
-    "part_of_speech": "v. phr.",
-    "note": "【片語】常用於行銷情境。promote 除了推廣，在多益中也常指「升職」。",
-    "sylWord": "pro·mote our"
-  },
-  {
     "word": "bought",
     "kk": "[ˈbɑt]",
     "translation": "購買",
@@ -191,12 +182,11 @@
     "sylKK": "ˈɪn·tɚ·ˌvju"
   },
   {
-    "word": "plenty of time",
-    "kk": "[ˈplɛnti ʌv taɪm]",
-    "translation": "充裕的時間",
-    "part_of_speech": "n. phr.",
-    "note": "【片語】plenty of 表示「許多、充足」。",
-    "sylWord": "plen·ty of time"
+    "word": "plenty of",
+    "kk": "[ˈplɛntɪ əv]",
+    "translation": "許多的、充足的",
+    "part_of_speech": "phr.",
+    "note": "多益數量片語，後接可數複數或不可數名詞：plenty of time（充裕的時間）、plenty of space／options。近 a lot of、lots of；反 a lack of。"
   },
   {
     "word": "revise",
@@ -206,14 +196,6 @@
     "note": "多益文書作業常用詞。例：revise the report (修改報告)。",
     "sylWord": "re·vise",
     "sylKK": "rɪ·ˈvaɪz"
-  },
-  {
-    "word": "contract during",
-    "kk": "[ˈkɑntrækt ˈdʊrɪŋ]",
-    "translation": "在合約期間",
-    "part_of_speech": "n. phr.",
-    "note": "【片語】contract 為多益商務合約情境核心詞。",
-    "sylWord": "con·tract dur·ing"
   },
   {
     "word": "head office",
@@ -355,30 +337,11 @@
     "sylKK": "ˈspok"
   },
   {
-    "word": "service",
-    "kk": "[ˈsɝvəs]",
-    "translation": "服務、維修",
-    "part_of_speech": "n.",
-    "note": "多益常見：customer service (客服) 或 in-service (維修中)。",
-    "sylWord": "ser·vice",
-    "sylKK": "ˈsɝ·vəs"
-  },
-  {
-    "word": "technician",
-    "kk": "[tɛkˈnɪʃən]",
-    "translation": "技術人員、技師",
-    "part_of_speech": "n.",
-    "note": "多益辦公設備維修情境常用詞。",
-    "sylWord": "tech·ni·cian",
-    "sylKK": "tɛk·ˈnɪ·ʃən"
-  },
-  {
-    "word": "draft of",
-    "kk": "[dræft ʌv]",
-    "translation": "（文件）的草稿",
+    "word": "service technician",
+    "kk": "[ˈsɝvɪs tɛkˈnɪʃən]",
+    "translation": "維修技師、服務技術人員",
     "part_of_speech": "n. phr.",
-    "note": "【片語】常用：the first draft (初稿)。",
-    "sylWord": "draf·t of"
+    "note": "多益辦公設備維修情境，職稱為一組。例：spoke to a very helpful service technician。近 repair technician、repairperson。相關：customer service（客服）、technical support（技術支援）。"
   },
   {
     "word": "flyer",
@@ -468,12 +431,11 @@
     "sylWord": "show· up"
   },
   {
-    "word": "come up",
-    "kk": "[kʌm ʌp]",
-    "translation": "（問題等）發生、被提及",
+    "word": "come up with",
+    "kk": "[kʌm ʌp wɪð]",
+    "translation": "想出、提出（辦法、點子）",
     "part_of_speech": "v. phr.",
-    "note": "【片語】常用於「事情突然發生」導致行程更動。",
-    "sylWord": "co·me· up"
+    "note": "多益會議與解決問題情境。come up with an alternative／a solution／an idea（想出替代方案／解決辦法／點子）。易混：come up（事情突然發生、被提起）。近 think of、devise。"
   },
   {
     "word": "alternative",

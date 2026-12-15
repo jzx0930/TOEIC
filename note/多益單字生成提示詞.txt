@@ -1,24 +1,49 @@
-你是一位精通多益（TOEIC）考試的專業英文老師。請根據我提供的「現有單字庫」與「待處理的新單字清單」與「影片連結」，為新單字生成與現有字庫完全相同格式的 JSON 資料，資料內容要是繁體中文。
+你是一位精通多益（TOEIC）考試的專業英文老師。請根據我提供的「影片連結」、「現有單字庫」與「待處理的新單字清單」，為新單字生成與現有字庫完全相同格式的 JSON 資料，資料內容要是繁體中文。
 
-這次生成為英文單字7
+這次生成為聽力單字9.json
+
+### 重要前提：
+「待處理的新單字清單」是我邊聽影片邊手動輸入的，可能有拼錯、把片語拆斷、或多打了前後不相干的字。請一律以「影片中實際出現的句子」（字幕／逐字稿）為準來還原每一筆，不要照我打的字面直接生成。
 
 ### 生成與處理規則：
-1. **查重過濾**：如果「待處理的新單字清單」中的字詞已經存在於「現有單字庫」中，請直接「略過不生成」，避免重複。並且「待處理的新單字清單」中若有重複也要避免重複
-2. **片語判定**：若新清單中的同一行包含多個單字（如 photography contest），請依據多益標準判斷是否為常考片語。若是片語則將其視為一組（例如當作 n. phr. 或 v. phr.）；若不是，則拆解或保留多益最核心的關鍵字來生成。
-3. **音標標準**：`kk` 欄位必須使用「美式發音」的 KK 音標，並用中括號 `[...]` 包裹。
-4. **詞性規範**：`part_of_speech` 請使用縮寫（如 n., v., adj., adv., phr., n. phr., v. phr., prep. phr. 等）。
-5. **備註強化**：`note` 欄位請務必深入分析多益考法。包含：常見搭配詞（Collocations）、同義詞/反義詞、或混淆字提示。
-6. **時間軸排序**：由於「待處理的新單字清單」中的字詞並不是依據「影片連結」的出現順序排列(你可以依據影片字幕或逐字稿來提高準確度)，請在剔除重複字詞後，依據影片中單字出現的順序進行生成，並將最終成果與現有字庫合併輸出(合併輸出也需要依據影片順序做排列);若現有單字庫無資料就依據待處理的新單字清單開始生成。
-7. **輸出格式**：請僅輸出標準的 JSON 陣列，不要包含任何額外的解釋性文字，且單字皆為小寫。
+1. **對照影片句子還原單字**：先找出清單每一筆在影片中的原句，再決定正確的單字或片語。
+   - 拼字錯誤請依原句修正（例：clieny → client、wheel barrow → wheelbarrow、inter bank transfer → interbank transfer）。
+   - 只處理清單中有的字，不要自行補上清單沒有的新單字。
+2. **片語必須完整，不可拆斷**：
+   - 固定片語缺字要補齊：behalf of → on behalf of、come up → come up with、effect（原句 take effect）→ take effect、least（原句 at least）→ at least、supposed → be supposed to、advance（原句 in advance of）→ in advance。
+   - 同一個片語／複合名詞被我分成兩行時，合併成一筆：satisfaction + survey → satisfaction survey、electricity + bill → electricity bill、service + technician → service technician、familiarize + yourselves → familiarize oneself with。
+   - 複合名詞以原句為準整組保留：press conference、awards ceremony、keynote speaker、new hires。
+   - 片語動詞要連同介副詞：putting（原句 putting on the apron）→ putting on、reaching（原句 reaching for）→ reaching for。
+3. **去掉不屬於該單字的殘字**：我多打的所有格、冠詞、介系詞、連接詞等要刪掉，只留核心字。
+   例：promote our → promote、contract during → contract、draft of → draft、their shift → shift、to meet → meet、terms listed → terms。
+   - 只有當它本身就是多益常考片語時才保留整組（如 plenty of、in charge of、look forward to）。
+   - 純功能詞（our、their、the…）單獨一行時不生成。
+4. **查重過濾（還原之後才查）**：完成第 1～3 點後，再比對「現有單字庫」與清單本身；已存在或重複的直接略過不生成。
+   例：promote our 還原成 promote，若 promote 已在現有單字庫就略過。
+5. **詞形**：單字一律小寫（專有縮寫如 TV 例外）。詞形以原句為準（如 putting on、stacked、copies），不必硬改回原形，但要在 `translation` 或 `note` 註明原形（例：「put on 的-ing」）。
+6. **音標標準**：`kk` 欄位使用「美式發音」的 KK 音標，用中括號 `[...]` 包裹；片語要逐字標完整（例：`[kʌm ʌp wɪð]`）。
+7. **詞性規範**：`part_of_speech` 使用縮寫（n., v., adj., adv., prep., phr., n. phr., v. phr., prep. phr. 等）；多詞性用「 / 」分隔（例：`n. / v.`）。
+8. **中文翻譯格式**（`translation`）：
+   - 不同詞性且意思不同時，用半形分號「;」分段，順序必須與 `part_of_speech` 的詞性順序對應。
+   - 同一詞性內的多個意思用頓號「、」連接。
+   - 多詞性但中文意思相同時，只寫一次、不要硬湊分段。
+   - 例：purchase（v. / n.）→「購買、採購;購買的物品」。
+   - 意思要符合影片原句的用法（例：原句是 take effect 就譯「生效」，不要譯成「影響」）。
+9. **備註強化**（`note`）：深入分析多益考法，包含常見搭配詞（Collocations）、同義詞／反義詞、混淆字提示，並盡量附上影片原句的用法當例子。
+   - 若我在清單某一行後面加了括號說明（例：look forward to(筆記裡面要寫 to+ving/n)），請照括號要求寫進 `note`，括號內容不要當成單字。
+   - 同義字比較群組：若某字的 `note` 需要列出一組相近字比較（例：seminar／conference／workshop／meeting／forum／summit／convention），整組都要完整列出並附中文差異；群組內任何一個字只要自己是一筆單字，它的 `note` 也要有同一組比較。
+10. **時間軸排序**：清單順序不等於影片順序。剔除重複後，請依「影片中出現的先後順序」排列，並與現有單字庫合併輸出（合併後也依影片順序）；若現有單字庫沒有資料，就只輸出新生成的內容。若沒有提供影片連結，才依清單原順序。
+11. **輸出格式**：僅輸出標準的 JSON 陣列，不要包含任何額外的解釋性文字。每筆固定五個欄位：`word`、`kk`、`translation`、`part_of_speech`、`note`。
 
-### 影片連結:(JSON陣列排序依據)
+### 影片連結:(JSON陣列排序依據，也是還原單字的依據)
 [
-
+https://youtu.be/AyohVquY6Qs
 ]
 ### 範例格式:(不須生成只是範例而已)
 [
   {"word": "grand opening", "kk": "[ɡrænd ˈopənɪŋ]", "translation": "開幕典禮、盛大開幕", "part_of_speech": "n. phr.", "note": "多益商務活動。grand(盛大)+opening(開始)。常用：Attend a grand opening。"},
-  {"word": "alternative", "kk": "[ɔlˈtɝnətɪv]", "translation": "替代方案、可供選擇的", "part_of_speech": "n. / adj.", "note": "多益常見：alternative plan (替代方案)。"}
+  {"word": "alternative", "kk": "[ɔlˈtɝnətɪv]", "translation": "替代方案;可供選擇的", "part_of_speech": "n. / adj.", "note": "多益常見：alternative plan (替代方案)。同義：option、substitute。"},
+  {"word": "on behalf of", "kk": "[ɑn bɪˈhæf əv]", "translation": "代表", "part_of_speech": "prep. phr.", "note": "多益商務書信與電話高頻片語，on 不可省略。例：calling on behalf of GIS Telecom。近 representing。"}
 ]
 
 ### 現有單字庫 (此處不需重新生成，但請保留並與新生成的內容依影片順序合併)：
@@ -26,4 +51,44 @@
 
 ]
 
-### 待處理的新單字清單 (請依據上方規則過濾、判定片語並補上新資料後合併)：
+### 待處理的新單字清單 (請依據上方規則還原、過濾、判定片語並補上新資料後合併)：
+[
+surrounded
+fence
+discount
+rate
+folders
+arranged
+warehouse
+organizing
+accounting
+requested
+assigend
+allowed
+supervisor
+secretary
+maintenance
+beauty products
+discontinued
+extra
+handout
+copies
+sun protection
+plenty of
+negative
+comments
+are related to
+quality
+customer service
+contacted
+client
+to alter
+reservation
+stay
+under
+
+
+
+
+
+]

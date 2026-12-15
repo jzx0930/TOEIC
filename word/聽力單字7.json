@@ -1,12 +1,10 @@
 [
   {
-    "word": "putting",
-    "kk": "[ˈpʌtɪŋ]",
-    "translation": "放置（put 的-ing）",
-    "part_of_speech": "v.",
-    "note": "多益 Part 1：a woman is putting dishes away（女子正把碗盤收好）。片語 put on（穿上）、put off（延後）、put together（組裝）。",
-    "sylKK": "ˈpʌ·tɪŋ",
-    "sylWord": "put·ting"
+    "word": "putting on",
+    "kk": "[ˈpʊtɪŋ ɑn]",
+    "translation": "穿上、戴上（put on 的-ing）",
+    "part_of_speech": "v. phr.",
+    "note": "多益 Part 1 必考陷阱：putting on 是「正在穿上」的動作，wearing 是「穿著」的狀態。例：The waitress is putting on the apron（女服務生正在穿圍裙）。反 take off（脫下）。相關：put off（延後）、put away（收好）、put together（組裝）。"
   },
   {
     "word": "apron",
@@ -25,15 +23,6 @@
     "note": "多益人資。集合名詞，personnel department＝人事部（＝HR）。易混 personal（個人的）、重音在字尾。",
     "sylKK": "ˌpɝ·sə·ˈnɛl",
     "sylWord": "per·son·nel"
-  },
-  {
-    "word": "row",
-    "kk": "[ˈro]",
-    "translation": "排、列",
-    "part_of_speech": "n.",
-    "note": "多益 Part 1／座位。rows of seats（一排排座位）、in a row（成排；連續地）。勿與 raw（生的）混淆。",
-    "sylKK": "ˈro",
-    "sylWord": "row"
   },
   {
     "word": "several",
@@ -90,13 +79,11 @@
     "sylWord": "fix·tures"
   },
   {
-    "word": "keynote",
-    "kk": "[ˈkiˌnot]",
-    "translation": "主題演講、基調",
-    "part_of_speech": "n.",
-    "note": "多益研討會。keynote speech／speaker／address（主題演講／主講人／專題演說）。",
-    "sylKK": "ˈki·ˌnot",
-    "sylWord": "key·note"
+    "word": "keynote speaker",
+    "kk": "[ˈkiˌnot ˈspikɚ]",
+    "translation": "主講人、專題演講者",
+    "part_of_speech": "n. phr.",
+    "note": "多益研討會情境。keynote speaker（主講人）、keynote speech／address（主題演講）。keynote 原指「基調、主旨」。相關：guest speaker（客座講者）、presenter（簡報者）。"
   },
   {
     "word": "checkup",
@@ -200,16 +187,14 @@
     "kk": "[ɪn ə ˈro]",
     "translation": "連續地；成一排",
     "part_of_speech": "phr.",
-    "note": "多益頻率／排列。three days in a row（連續三天）、sit in a row（坐成一排）。近 consecutively。"
+    "note": "多益頻率／排列，一個片語兩種意思。①成一排：Several trucks are parked in a row（幾輛卡車停成一排）。②連續地：three months in a row（連續三個月）。近 consecutively。row＝排、列（rows of seats 一排排座位）；勿與 raw（生的）混淆。"
   },
   {
-    "word": "hires",
-    "kk": "[ˈhaɪɚz]",
-    "translation": "新進員工;雇用（第三人稱）",
-    "part_of_speech": "n. / v.",
-    "note": "多益人資。new hires（新進員工）、hire staff（雇用員工）。近 recruit。反 fire、lay off。",
-    "sylKK": "ˈhaɪ·ɚz",
-    "sylWord": "hi·res"
+    "word": "new hires",
+    "kk": "[nu haɪrz]",
+    "translation": "新進員工",
+    "part_of_speech": "n. phr.",
+    "note": "多益人資情境，hire 在此作名詞「受雇者」。例：All new hires are required to attend the orientation（所有新進員工都必須參加新人訓練）。近 new employees、new recruits。動詞 hire（雇用）；反 fire、lay off。"
   },
   {
     "word": "required",
@@ -347,12 +332,10 @@
     "sylWord": "sculp·tures"
   },
   {
-    "word": "display",
-    "kk": "[dɪˈsple]",
-    "translation": "展示、陳列",
-    "part_of_speech": "n. / v.",
-    "note": "多益零售／Part 1。on display（展示中）、goods are displayed（商品被陳列）。近 exhibit、show。",
-    "sylKK": "dɪ·ˈsple",
-    "sylWord": "dis·play"
+    "word": "on display",
+    "kk": "[ɑn dɪˈsple]",
+    "translation": "展示中、陳列中",
+    "part_of_speech": "prep. phr.",
+    "note": "多益零售／展覽／Part 1。paintings and sculptures on display（展出的畫作與雕塑）、be on display（展示中）。近 on exhibit、on show。display 作 n./v.「展示、陳列」：goods are displayed（商品被陳列）。"
   }
 ]

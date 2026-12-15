@@ -1,11 +1,12 @@
 [
   {
-    "word": "wheel barrow",
-    "kk": "[ˈhwil ˌbæro]",
+    "word": "wheelbarrow",
+    "kk": "[ˈwilˌbɛro]",
     "translation": "獨輪手推車",
-    "part_of_speech": "n. phr.",
-    "note": "多益聽力 Part 1 高頻單字。常見於工地、園藝與戶外勞動情境。常用搭配：push a wheelbarrow (推獨輪車)、load a wheelbarrow (裝載手推車)。",
-    "sylWord": "wheel bar·row"
+    "part_of_speech": "n.",
+    "note": "多益聽力 Part 1 高頻單字，是一個字、不分開寫。常見於工地、園藝與戶外勞動情境。常用搭配：push a wheelbarrow（推獨輪車）、load equipment into a wheelbarrow（把器材裝上手推車）。",
+    "sylKK": "ˈwil·ˌbɛ·ro",
+    "sylWord": "wheel·bar·row"
   },
   {
     "word": "bricks",
@@ -309,12 +310,13 @@
     "sylKK": "ə·ˈpɛn·dɪks"
   },
   {
-    "word": "terms listed",
-    "kk": "[tɝmz ˈlɪstɪd]",
-    "translation": "列出的條款、列出的術語",
-    "part_of_speech": "n. phr.",
-    "note": "多益合約與法律合規情境。term 可指「條款」或「術語」。常見搭配：terms and conditions (合約條款與條件)。",
-    "sylWord": "terms list·ed"
+    "word": "terms",
+    "kk": "[ˈtɝmz]",
+    "translation": "術語、條款（複數）",
+    "part_of_speech": "n.",
+    "note": "多益合約與文件情境。term 可指「術語」「條款」「期限」。例：all the terms listed alphabetically（所有術語依字母順序列出）。常見搭配：terms and conditions（條款與條件）、in terms of（就…而言）、long-term（長期的）。",
+    "sylKK": "ˈtɝmz",
+    "sylWord": "terms"
   },
   {
     "word": "alphabetically",
@@ -342,12 +344,11 @@
     "sylWord": "mar·ket·ing ex·pe·ri·ence"
   },
   {
-    "word": "asset",
-    "kk": "[gʊd ˈæset tu]",
-    "translation": "人才;優點",
-    "part_of_speech": "adj. phr.",
-    "note": "多益推薦信、主管評語高頻讚美用語。asset 指「資產、優勢、有用的人才」。常考用法：be a valuable asset to the company。",
-    "sylWord": "as·set"
+    "word": "be an asset to",
+    "kk": "[bi ən ˈæsɛt tu]",
+    "translation": "是…的寶貴人才、對…大有助益",
+    "part_of_speech": "v. phr.",
+    "note": "多益推薦信、面試與主管評語高頻讚美用語。例：Ms. Jones will be a good asset to the team（瓊斯女士會是團隊的得力人才）。常見：be a valuable／great asset to the company。asset 原義「資產、優勢」，反 liability（負債、累贅）。"
   },
   {
     "word": "promotional code",
@@ -420,12 +421,11 @@
     "sylKK": "ə·ˈvɔɪd"
   },
   {
-    "word": "behalf of",
-    "kk": "[bɪˈhæf ʌv]",
+    "word": "on behalf of",
+    "kk": "[ɑn bɪˈhæf əv]",
     "translation": "代表",
-    "part_of_speech": "phr.",
-    "note": "多益商務書信、公共演講極高頻片語。固定用法為 on behalf of... (代表某个体或组织)。如：on behalf of the committee (代表委員會)。",
-    "sylWord": "be·half of"
+    "part_of_speech": "prep. phr.",
+    "note": "多益商務書信、電話與致詞極高頻片語，on 不可省略。例：calling on behalf of GIS Telecom（代表 GIS 電信來電）、on behalf of the committee（代表委員會）。也可寫 on one's behalf。近 representing。"
   },
   {
     "word": "february",

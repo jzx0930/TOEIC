@@ -27,13 +27,11 @@
     "sylWord": "air·plane"
   },
   {
-    "word": "reaching",
-    "kk": "[ˈritʃɪŋ]",
-    "translation": "伸手拿、到達（reach 的-ing）",
-    "part_of_speech": "v.",
-    "note": "多益 Part 1 高頻：a man is reaching for a book（男子正伸手拿書）。搭 reach for（伸手拿）、reach an agreement（達成協議）。",
-    "sylKK": "ˈri·tʃɪŋ",
-    "sylWord": "reach·ing"
+    "word": "reaching for",
+    "kk": "[ˈritʃɪŋ fɔr]",
+    "translation": "伸手去拿（reach for 的-ing）",
+    "part_of_speech": "v. phr.",
+    "note": "多益 Part 1 高頻動作：a woman is reaching for a book（女子正伸手拿書）。reach for + 物。易混：reach + 地點／目標（到達、達成），如 reach an agreement（達成協議）。"
   },
   {
     "word": "legal",
@@ -61,13 +59,11 @@
     "note": "多益商務社交。搭 exchange／hand out business cards（交換／發名片）。單張 a business card。"
   },
   {
-    "word": "effect",
-    "kk": "[ɪˈfɛkt]",
-    "translation": "影響、效果",
-    "part_of_speech": "n.",
-    "note": "多益超易混：effect（n. 結果）vs affect（v. 影響）。搭 take effect（生效）、side effect（副作用）、have an effect on。",
-    "sylKK": "ɪ·ˈfɛkt",
-    "sylWord": "ef·fect"
+    "word": "take effect",
+    "kk": "[tek ɪˈfɛkt]",
+    "translation": "生效、開始實施",
+    "part_of_speech": "v. phr.",
+    "note": "多益公告／規定必考：The schedule change will take effect on…（時刻表變更將於…生效）。近 go into effect、come into effect、become effective。易混：effect（n. 效果、影響）vs affect（v. 影響）。相關：side effect（副作用）、have an effect on。"
   },
   {
     "word": "qualified",
@@ -149,22 +145,18 @@
     "sylWord": "ac·com·pa·ny"
   },
   {
-    "word": "awards",
-    "kk": "[əˈwɔrdz]",
-    "translation": "獎項（複數）",
-    "part_of_speech": "n.",
-    "note": "多益頒獎／表揚。win／receive an award（得獎）、awards ceremony（頒獎典禮）。動詞 award sb sth（頒發）。",
-    "sylKK": "ə·ˈwɔrdz",
-    "sylWord": "a·wards"
+    "word": "awards ceremony",
+    "kk": "[əˈwɔrdz ˈsɛrəˌmonɪ]",
+    "translation": "頒獎典禮",
+    "part_of_speech": "n. phr.",
+    "note": "多益頒獎／表揚情境。attend／host an awards ceremony（出席／主持頒獎典禮）。win／receive an award（得獎）。動詞 award sb sth（頒發）。相關：opening ceremony（開幕典禮）。"
   },
   {
-    "word": "supposed",
-    "kk": "[səˈpozd]",
-    "translation": "應該、被規定",
-    "part_of_speech": "adj.",
-    "note": "多益義務／預期。be supposed to V（理應、被規定要做）。動詞 suppose（假設、認為）。",
-    "sylKK": "sə·ˈpozd",
-    "sylWord": "sup·posed"
+    "word": "be supposed to",
+    "kk": "[bi səˈpozd tu]",
+    "translation": "應該、理應、預定",
+    "part_of_speech": "phr.",
+    "note": "多益義務／預期。be supposed to + V：My train was supposed to leave at 10（我的火車本來應該 10 點開）。過去式常暗示「本來該…但沒有」。近 be scheduled to、be expected to。動詞 suppose（假設、認為）。"
   },
   {
     "word": "initial",
