@@ -98,24 +98,29 @@ body {
   box-shadow: 0 0 12px rgba(0, 255, 153, 0.5);
 }
 
-/* 手機：三個分頁等分填滿、縮小字級與內距，避免英文字太寬超出畫面 */
+/* 手機：四個分頁依文字長度分配寬度填滿一列（Pronunciation 較長、Topics 較短），
+   縮小字級與內距，避免英文字太寬超出畫面 */
 @media (max-width: 600px) {
   .tab-bar {
-    gap: 6px;
-    padding: 0 4px;
+    gap: 4px;
+    padding: 0;
   }
   .tab-btn {
-    flex: 1 1 0;
+    flex: 1 1 auto;
     min-width: 0;
-    padding: 9px 6px;
-    font-size: 13px;
+    padding: 9px 3px;
+    font-size: 12px;
     white-space: nowrap;
   }
 }
 @media (max-width: 380px) {
+  .tab-bar {
+    gap: 4px;
+  }
   .tab-btn {
-    padding: 8px 4px;
-    font-size: 12px;
+    padding: 8px 3px;
+    font-size: 11px;
+    border-width: 1.5px;
   }
 }
 
@@ -2299,4 +2304,168 @@ h3 {
 .spell-guide details > .spell-note { padding: 0 16px 12px; margin: 6px 0 0; }
 @media (max-width: 480px) {
   .spell-tbl th, .spell-tbl td { padding: 7px 8px; font-size: 0.85em; }
+}
+
+/* ==================== 主題卡片分頁（Topics） ==================== */
+/* 卡片選單上方的一行說明 */
+.topic-intro {
+  color: var(--text-gray);
+  font-size: 14px;
+  margin: 0 0 16px 0;
+}
+
+/* 卡片選單：自動換行的格線 */
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 10px 20px;
+  text-align: left;
+}
+
+/* 單張主題卡片：圖示＋標題＋說明＋筆數，可點擊 */
+.topic-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 150px;
+  padding: 18px 16px 14px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-dark);
+  border-top: 3px solid var(--bright-green);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+}
+.topic-card:hover,
+.topic-card:focus-visible {
+  border-color: var(--bright-green);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 255, 153, 0.25);
+  outline: none;
+}
+.topic-icon {
+  font-size: 30px;
+  line-height: 1;
+}
+.topic-title {
+  color: var(--primary-green);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.topic-desc {
+  color: var(--text-gray);
+  font-size: 13px;
+  line-height: 1.5;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.topic-count {
+  color: var(--bright-green);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* 主題內容：上方「返回卡片」＋主題標題 */
+.topic-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  max-width: 1350px;
+  margin: 0 auto 14px;
+  padding: 0 10px;
+  text-align: left;
+}
+.topic-back {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 8px 14px;
+  border: 2px solid var(--bright-green);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--bright-green);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+}
+.topic-back:hover {
+  background: var(--bright-green);
+  color: var(--dark-bg);
+}
+.topic-detail-title {
+  flex: 1 1 200px;
+  min-width: 0;
+  color: var(--primary-green);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* 主題提示框（黃色虛線，與文法的提示框同風格） */
+.topic-tip {
+  max-width: 1330px;
+  margin: 0 auto 6px;
+  padding: 10px 14px;
+  border: 1px dashed var(--yellow);
+  border-radius: 8px;
+  color: var(--yellow);
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+/* 主題內的單字卡列：版面與單字分頁的 .content-row 相同，但不共用 class */
+.topic-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px 10px;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1200px) {
+  .topic-cards {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+}
+@media (max-width: 768px) {
+  .topic-cards {
+    grid-template-columns: 1fr; /* 單欄 */
+    gap: 14px;
+    padding: 10px 0;
+  }
+  .topic-tip {
+    margin: 0 0 6px;
+    font-size: 13px;
+  }
+  .topic-detail-head {
+    padding: 0;
+  }
+  .topic-detail-title {
+    font-size: 17px;
+  }
+}
+@media (max-width: 600px) {
+  .topic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* 手機一列兩張 */
+    gap: 10px;
+    padding: 0 0 16px;
+  }
+  .topic-card {
+    min-height: 130px;
+    padding: 14px 12px 10px;
+  }
+  .topic-icon { font-size: 26px; }
+  .topic-title { font-size: 15px; }
+  .topic-desc { font-size: 12px; }
 }

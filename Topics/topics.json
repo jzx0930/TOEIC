@@ -1,0 +1,70 @@
+[
+  {
+    "id": "toeic800-business-10",
+    "icon": "💼",
+    "title": "多益 800 分必備｜10 個高頻商務單字",
+    "desc": "expedite、renovation、substantial… 十個商務情境常考字。",
+    "tip": "這十個字在多益 Part 5～7 的商務書信、公告、合約裡反覆出現，建議連同搭配詞一起記。",
+    "items": [
+      {"word": "expedite", "kk": "[ˈɛkspɪˌdaɪt]", "translation": "加快、加速處理", "part_of_speech": "v.", "note": "多益物流／行政流程。expedite the process／delivery／shipping（加快流程／配送／出貨）、expedited shipping（加急運送）。近 speed up、accelerate、hasten；反 delay。"},
+      {"word": "renovation", "kk": "[ˌrɛnəˈveʃən]", "translation": "翻新、整修", "part_of_speech": "n.", "note": "多益設施公告。under renovation（整修中）、undergo renovations（進行整修）、be closed for renovation（因整修關閉）。動詞 renovate。近 remodeling、refurbishment。"},
+      {"word": "substantial", "kk": "[səbˈstænʃəl]", "translation": "大量的、可觀的", "part_of_speech": "adj.", "note": "多益財報／業績。a substantial increase／amount／discount（大幅成長／可觀金額／大折扣）。副詞 substantially（大幅地）。近 considerable、significant；反 slight、minimal。"},
+      {"word": "designate", "kk": "[ˈdɛzɪgˌnet]", "translation": "指定、指派", "part_of_speech": "v.", "note": "多益規定／人事。designated area／parking（指定區域／停車位）、designate A as B（指定 A 為 B）、be designated to V。近 appoint、assign。"},
+      {"word": "prerequisite", "kk": "[priˈrɛkwəzɪt]", "translation": "先決條件、必要條件", "part_of_speech": "n.", "note": "多益徵才／課程。a prerequisite for／to（…的先決條件）：Experience is a prerequisite for the position。近 requirement、precondition。易混：perquisite（＝perk，津貼、額外福利）。"},
+      {"word": "confidential", "kk": "[ˌkɑnfəˈdɛnʃəl]", "translation": "機密的、保密的", "part_of_speech": "adj.", "note": "多益合約／人資。confidential information／documents（機密資訊／文件）、keep sth confidential（將…保密）、strictly confidential（極機密）。名詞 confidentiality。易混：confident（有自信的）。"},
+      {"word": "merchandise", "kk": "[ˈmɝtʃənˌdaɪz]", "translation": "商品、貨品", "part_of_speech": "n.", "note": "多益零售。不可數名詞，不加 s：pay for their merchandise（為商品結帳）、defective merchandise（瑕疵商品）。近 goods、products。相關：merchant（商人）。"},
+      {"word": "periodically", "kk": "[ˌpɪrɪˈɑdɪklɪ]", "translation": "定期地、週期性地", "part_of_speech": "adv.", "note": "多益維護／檢查。check／update／review periodically（定期檢查／更新／審查）。形容詞 periodic；名詞 periodical（期刊）。近 regularly、at regular intervals。"},
+      {"word": "retrieve", "kk": "[rɪˈtriv]", "translation": "取回、檢索", "part_of_speech": "v.", "note": "多益資訊／行李。retrieve data／files（擷取資料／檔案）、retrieve one's luggage（取回行李）。名詞 retrieval。近 recover、get back。"},
+      {"word": "incentive", "kk": "[ɪnˈsɛntɪv]", "translation": "誘因、獎勵措施", "part_of_speech": "n.", "note": "多益人資／政策。provide incentives for（為…提供誘因）、tax incentive（租稅優惠）、incentive program／bonus（獎勵方案／獎金）。近 motivation、reward。"}
+    ]
+  },
+  {
+    "id": "months",
+    "icon": "📅",
+    "title": "月份｜1～12 月",
+    "desc": "January 到 December，含縮寫與介系詞用法。",
+    "tip": "月份第一個字母一定大寫。只有月份／年份用 in（in March）；有確切日期用 on（on March 5th）。多益聽力常考日期，縮寫也要認得。",
+    "items": [
+      {"word": "January", "kk": "[ˈdʒænjuˌɛrɪ]", "translation": "一月", "part_of_speech": "n.", "note": "縮寫 Jan.。in January（在一月）、on January 1st（一月一日）。第一季 Q1＝January～March。"},
+      {"word": "February", "kk": "[ˈfɛbruˌɛrɪ]", "translation": "二月", "part_of_speech": "n.", "note": "縮寫 Feb.。拼字注意中間的 r（Feb-ru-ary）；口語常唸成 [ˈfɛbjuˌɛrɪ]。"},
+      {"word": "March", "kk": "[mɑrtʃ]", "translation": "三月", "part_of_speech": "n.", "note": "縮寫 Mar.。小寫 march 是「行進、遊行」。第一季最後一個月，常見 by the end of March（三月底前）。"},
+      {"word": "April", "kk": "[ˈeprəl]", "translation": "四月", "part_of_speech": "n.", "note": "縮寫 Apr.。第二季 Q2＝April～June。"},
+      {"word": "May", "kk": "[me]", "translation": "五月", "part_of_speech": "n.", "note": "沒有縮寫。小寫 may 是助動詞「可能、可以」，聽力靠前後文分辨。"},
+      {"word": "June", "kk": "[dʒun]", "translation": "六月", "part_of_speech": "n.", "note": "縮寫 Jun.。聽力易與 July 混淆：June 一個音節，July 重音在後。"},
+      {"word": "July", "kk": "[dʒuˈlaɪ]", "translation": "七月", "part_of_speech": "n.", "note": "縮寫 Jul.。重音在第二音節。第三季 Q3＝July～September。"},
+      {"word": "August", "kk": "[ˈɔgəst]", "translation": "八月", "part_of_speech": "n.", "note": "縮寫 Aug.。重音在第一音節。"},
+      {"word": "September", "kk": "[sɛpˈtɛmbɚ]", "translation": "九月", "part_of_speech": "n.", "note": "縮寫 Sep. 或 Sept.。"},
+      {"word": "October", "kk": "[ɑkˈtobɚ]", "translation": "十月", "part_of_speech": "n.", "note": "縮寫 Oct.。第四季 Q4＝October～December。"},
+      {"word": "November", "kk": "[noˈvɛmbɚ]", "translation": "十一月", "part_of_speech": "n.", "note": "縮寫 Nov.。"},
+      {"word": "December", "kk": "[dɪˈsɛmbɚ]", "translation": "十二月", "part_of_speech": "n.", "note": "縮寫 Dec.。year-end（年終）相關：year-end sale（年終特賣）、fiscal year（會計年度）。"}
+    ]
+  },
+  {
+    "id": "directions",
+    "icon": "🧭",
+    "title": "方位｜東南西北",
+    "desc": "east、south、west、north 與延伸用法。",
+    "tip": "英文習慣說 north, south, east, west。複合方位「南北在前」：northeast 東北、southeast 東南、northwest 西北、southwest 西南（和中文順序相反）。",
+    "items": [
+      {"word": "east", "kk": "[ist]", "translation": "東方;東邊的;向東", "part_of_speech": "n. / adj. / adv.", "note": "形容詞另有 eastern（東部的）。in the east of（在…境內的東部）、to the east of（在…以東）、on the east side（在東側）、head east（往東走）。"},
+      {"word": "south", "kk": "[saʊθ]", "translation": "南方;南邊的;向南", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 southern [ˈsʌðɚn]（南部的，母音不同要注意）。southbound（南下的）：southbound train。"},
+      {"word": "west", "kk": "[wɛst]", "translation": "西方;西邊的;向西", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 western（西部的、西方的）。at the west side of the building（在大樓西側）、the west entrance（西側入口）。"},
+      {"word": "north", "kk": "[nɔrθ]", "translation": "北方;北邊的;向北", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 northern [ˈnɔrðɚn]（北部的）。northbound（北上的）、due north（正北方）。"}
+    ]
+  },
+  {
+    "id": "numbers",
+    "icon": "🔢",
+    "title": "數字單位｜十、百、千、萬、十萬、百萬",
+    "desc": "ten 到 million，含中英文位數換算。",
+    "tip": "中文四位一數（萬、億），英文三位一撇（thousand、million、billion）。所以「萬」沒有單一個字：1 萬＝ten thousand、10 萬＝one hundred thousand、100 萬＝one million。前面有數字時單位不加 s：two hundred、three thousand。",
+    "items": [
+      {"word": "ten", "kk": "[tɛn]", "translation": "十（10）", "part_of_speech": "num.", "note": "tens of（數十個）。ten percent（百分之十）。序數 tenth（第十、十分之一）。"},
+      {"word": "hundred", "kk": "[ˈhʌndrəd]", "translation": "百（100）", "part_of_speech": "num.", "note": "one／a hundred。前有數字不加 s：two hundred。hundreds of（數以百計的）才加 s。百位後常接 and：two hundred (and) fifty。"},
+      {"word": "thousand", "kk": "[ˈθaʊzənd]", "translation": "千（1,000）", "part_of_speech": "num.", "note": "three thousand（三千，不加 s）、thousands of（數以千計的）。口語／商務常寫 K：50K＝fifty thousand。"},
+      {"word": "ten thousand", "kk": "[tɛn ˈθaʊzənd]", "translation": "萬（10,000）", "part_of_speech": "num.", "note": "英文沒有「萬」這個單位，用「幾個千」來說：5 萬＝fifty thousand、8 萬 5 千＝eighty-five thousand。tens of thousands of（數萬的）。"},
+      {"word": "hundred thousand", "kk": "[ˈhʌndrəd ˈθaʊzənd]", "translation": "十萬（100,000）", "part_of_speech": "num.", "note": "完整說法 one／a hundred thousand。30 萬＝three hundred thousand、53 萬＝five hundred (and) thirty thousand。hundreds of thousands of（數十萬的）。"},
+      {"word": "million", "kk": "[ˈmɪljən]", "translation": "百萬（1,000,000）", "part_of_speech": "num.", "note": "two million（兩百萬，不加 s）、millions of（數以百萬計的）。1 千萬＝ten million、1 億＝one hundred million、10 億＝one billion。商務縮寫 M：$2M。"}
+    ]
+  }
+]

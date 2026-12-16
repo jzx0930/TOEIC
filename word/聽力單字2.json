@@ -83,15 +83,6 @@
     "sylKK": "ˌri·ˈplest"
   },
   {
-    "word": "our",
-    "kk": "[ˈaʊɚ]",
-    "translation": "我們的",
-    "part_of_speech": "pron.",
-    "note": "多益商務聽力中代表公司方的所有格。常出現於內部會議：our company (我們公司)、our net profit (我們的淨利)。",
-    "sylWord": "our",
-    "sylKK": "ˈaʊ·ɚ"
-  },
-  {
     "word": "net profit",
     "kk": "[nɛt ˈprɑfɪt]",
     "translation": "淨利、純利",
@@ -423,13 +414,13 @@
     "sylWord": "cut en·er·gy cost"
   },
   {
-    "word": "section",
-    "kk": "[ˈsɛkʃən]",
-    "translation": "部分、區段、(會議的)環環節",
+    "word": "session",
+    "kk": "[ˈsɛʃən]",
+    "translation": "（會議、活動的）場次、時段",
     "part_of_speech": "n.",
-    "note": "多益會議或文件結構情境。常見搭配：Q&A section (問答環節)、technical section (技術章節)。",
-    "sylWord": "sec·tion",
-    "sylKK": "ˈsɛk·ʃən"
+    "note": "多益會議與教育訓練情境。例：a question and answer session after each presentation（每場簡報後的問答時間）。常見搭配：Q&A session（問答時間）、training session（訓練課程）、orientation session（新人說明會）、morning session（上午場）。易混：section（部分、區段、部門）——發音少一個 k，聽力常考。",
+    "sylWord": "ses·sion",
+    "sylKK": "ˈsɛ·ʃən"
   },
   {
     "word": "included",

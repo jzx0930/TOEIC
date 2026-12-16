@@ -1,6 +1,6 @@
 你是一位精通多益（TOEIC）考試的專業英文老師。請根據我提供的「影片連結」、「現有單字庫」與「待處理的新單字清單」，為新單字生成與現有字庫完全相同格式的 JSON 資料，資料內容要是繁體中文。
 
-這次生成為聽力單字9.json
+這次生成為:聽力單字9.json
 
 ### 重要前提：
 「待處理的新單字清單」是我邊聽影片邊手動輸入的，可能有拼錯、把片語拆斷、或多打了前後不相干的字。請一律以「影片中實際出現的句子」（字幕／逐字稿）為準來還原每一筆，不要照我打的字面直接生成。
@@ -86,9 +86,52 @@ to alter
 reservation
 stay
 under
-
+potential
+demand
+visitors
+encouraged
+advantage
+guided
+tour
+assembly plants
+inspection
+find out
+circus
+performance
+sorts
+person
+handle
+inquiries
+through
+elevators 
+accessible
+routine
+maintenance
+afraid
+evening
+inspectors
+wiring
+recommended
+immediately
+delivered
+noticed
+damaged
+inconvenience
+enclosed
+shipment
+decided
+reimbursement
+tuition
+employees
+classes
+institute
 
 
 
 
 ]
+
+
+1~12月
+東南西北
+十 百 千 萬 十萬 百萬
