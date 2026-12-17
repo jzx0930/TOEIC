@@ -2325,7 +2325,7 @@ h3 {
   text-align: left;
 }
 
-/* 單張主題卡片：圖示＋標題＋說明＋筆數，可點擊 */
+/* 單張主題卡片：圖示＋標題＋說明＋筆數，可點擊；進場時依序浮現 */
 .topic-card {
   display: flex;
   flex-direction: column;
@@ -2337,8 +2337,10 @@ h3 {
   border-top: 3px solid var(--bright-green);
   border-radius: 12px;
   cursor: pointer;
-  transition: all var(--transition-speed);
+  transition: border-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
+  animation: topicCardIn 0.45s ease-out backwards;
 }
+@keyframes topicCardIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .topic-card:hover,
 .topic-card:focus-visible {
   border-color: var(--bright-green);
@@ -2349,7 +2351,9 @@ h3 {
 .topic-icon {
   font-size: 30px;
   line-height: 1;
+  width: fit-content;
 }
+.topic-card:hover .topic-icon { animation: topicFloat 1.2s ease-in-out infinite; }
 .topic-title {
   color: var(--primary-green);
   font-size: 17px;
@@ -2371,19 +2375,36 @@ h3 {
   text-align: right;
 }
 
-/* 主題內容：上方「返回卡片」＋主題標題 */
-.topic-detail-head {
+/* ---------- 主題頁（點進卡片後；像另一個網頁） ---------- */
+/* 進入主題頁時藏起分頁大標題，讓主題頁自己當主角 */
+#tab-topics.in-topic > h2 { display: none; }
+
+.topic-page {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 10px;
+  text-align: left;
+  animation: topicPageIn 0.35s ease-out;
+}
+@keyframes topicPageIn { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+
+/* 導覽列：返回鈕＋目前位置 */
+.topic-nav {
   display: flex;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-  max-width: 1350px;
-  margin: 0 auto 14px;
-  padding: 0 10px;
-  text-align: left;
+  margin: 4px 0 14px;
+}
+.topic-crumb {
+  flex: 1 1 160px;
+  min-width: 0;
+  color: var(--text-gray);
+  font-size: 13px;
+  overflow-wrap: anywhere;
 }
 .topic-back {
-  flex: 0 0 auto;
+  flex: 0 1 auto;
   margin: 0;
   padding: 8px 14px;
   border: 2px solid var(--bright-green);
@@ -2394,66 +2415,110 @@ h3 {
   font-weight: 700;
   cursor: pointer;
   transition: all var(--transition-speed);
+  overflow-wrap: anywhere;
 }
 .topic-back:hover {
   background: var(--bright-green);
   color: var(--dark-bg);
 }
-.topic-detail-title {
-  flex: 1 1 200px;
-  min-width: 0;
+
+/* 主視覺：大圖示（上下漂浮）＋標題＋說明＋小標籤，背景有一道掃過的光 */
+.topic-hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 22px;
+  margin-bottom: 14px;
+  border: 1px solid var(--bright-green);
+  border-radius: 16px;
+  background: radial-gradient(circle at 10% 20%, rgba(0, 255, 153, 0.16), transparent 55%), #0b0b0b;
+  box-shadow: 0 0 22px rgba(0, 255, 153, 0.14);
+}
+.topic-hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 120px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 153, 0.10), transparent);
+  transform: translateX(-160px);
+  animation: topicSweep 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes topicSweep { 0%, 20% { transform: translateX(-160px); } 80%, 100% { transform: translateX(1500px); } }
+.topic-hero-icon {
+  flex: 0 0 auto;
+  font-size: 58px;
+  line-height: 1;
+  animation: topicFloat 3s ease-in-out infinite;
+}
+@keyframes topicFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+.topic-hero-text { min-width: 0; }
+.topic-hero-title {
   color: var(--primary-green);
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1.4;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.35;
   overflow-wrap: anywhere;
+  text-shadow: 0 0 14px rgba(0, 255, 0, 0.3);
+}
+.topic-hero-desc {
+  color: var(--text-gray);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+.topic-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.topic-chip {
+  padding: 3px 10px;
+  border: 1px solid var(--border-dark);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--bright-green);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 /* 主題提示框（黃色虛線，與文法的提示框同風格） */
 .topic-tip {
-  max-width: 1330px;
-  margin: 0 auto 6px;
+  margin: 0 0 14px;
   padding: 10px 14px;
   border: 1px dashed var(--yellow);
   border-radius: 8px;
   color: var(--yellow);
   font-size: 14px;
   line-height: 1.7;
-  text-align: left;
 }
 
-/* 主題內的單字卡列：版面與單字分頁的 .content-row 相同，但不共用 class */
-.topic-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 20px;
-  padding: 20px 10px;
-  max-width: 1350px;
-  margin: 0 auto;
-}
+/* 字卡區塊（沿用單字分頁的 .section：標題列有次數／速度／循環播放鈕） */
+.topic-section { margin-bottom: 18px; }
 
-@media (max-width: 1200px) {
-  .topic-cards {
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 16px;
-  }
+/* 頁尾：上一個主題／返回選單／下一個主題 */
+.topic-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 0 0 30px;
 }
+.topic-foot .topic-back { flex: 1 1 180px; font-size: 13px; }
+
 @media (max-width: 768px) {
-  .topic-cards {
-    grid-template-columns: 1fr; /* 單欄 */
-    gap: 14px;
-    padding: 10px 0;
-  }
-  .topic-tip {
-    margin: 0 0 6px;
-    font-size: 13px;
-  }
-  .topic-detail-head {
-    padding: 0;
-  }
-  .topic-detail-title {
-    font-size: 17px;
-  }
+  .topic-page { padding: 0; }
+  .topic-hero { padding: 18px 14px; gap: 14px; }
+  .topic-hero-icon { font-size: 44px; }
+  .topic-hero-title { font-size: 20px; }
+  .topic-tip { font-size: 13px; }
 }
 @media (max-width: 600px) {
   .topic-grid {
@@ -2468,6 +2533,9 @@ h3 {
   .topic-icon { font-size: 26px; }
   .topic-title { font-size: 15px; }
   .topic-desc { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .topic-card, .topic-page, .topic-hero-icon, .topic-hero::after, .topic-card:hover .topic-icon { animation: none; }
 }
 
 /* ---------- 字卡內的小動畫（只出現在主題卡片分頁；SVG 在 index.html 的 TOPIC_ANIMS） ---------- */
@@ -2510,6 +2578,10 @@ h3 {
 .mini-anim .w { fill: var(--text-white); }
 .mini-anim .k { fill: #000; }
 .mini-anim .t { fill: var(--text-white); font-size: 20px; font-weight: 700; text-anchor: middle; font-family: Arial, sans-serif; }
+/* tx＝通用文字（置中、粗體；顏色用 f/y/w/k/g 指定），mono＝等寬字，g＝灰字 */
+.mini-anim .tx { font-weight: 700; text-anchor: middle; font-family: Arial, "Segoe UI", sans-serif; }
+.mini-anim .tx.mono { font-family: Consolas, Menlo, "Courier New", monospace; }
+.mini-anim .g { fill: #8a8a8a; }
 /* 會縮放／旋轉的元件：以自己的外框為基準 */
 .mini-anim [class*="ma-"] { transform-box: fill-box; }
 
@@ -2599,6 +2671,33 @@ h3 {
   74% { transform: translate(100px, -68px); } 84%, 100% { transform: translate(120px, -54px); }
 }
 @keyframes maIncStar { 0% { transform: scale(.85) rotate(-8deg); } 100% { transform: scale(1.25) rotate(8deg); } }
+
+/* month：月曆由上往下翻出來；一年 12 格中，已過的月份依序亮起，這個月放大閃動 */
+.ma-mon-page { transform-origin: center top; animation: maMonPage 4.2s ease-out infinite; }
+.ma-mon-past { fill: var(--bright-green); opacity: .3; animation: maMonPast 4.2s ease-out infinite backwards; }
+.ma-mon-now { transform-origin: center; animation: maMonNow 1.1s ease-in-out infinite alternate; }
+@keyframes maMonPage { 0% { transform: scaleY(.05); opacity: 0; } 12%, 100% { transform: scaleY(1); opacity: 1; } }
+@keyframes maMonPast { 0% { opacity: .06; } 8%, 100% { opacity: .3; } }
+@keyframes maMonNow { 0% { transform: scale(.9); opacity: .75; } 100% { transform: scale(1.28); opacity: 1; } }
+
+/* compass：指針從北方擺到目標方位（先衝過頭再回彈），目標字母閃動，左側箭頭朝該方向前進 */
+.ma-dir-needle { transform-origin: center; transform: rotate(var(--deg, 0deg)); animation: maDirNeedle 3.8s ease-in-out infinite; }
+.ma-dir-hit { animation: maDirHit 3.8s ease-in-out infinite; }
+.ma-dir-arrow { animation: maDirArrow 1.3s ease-in-out infinite; }
+@keyframes maDirNeedle {
+  0%, 8% { transform: rotate(0deg); }
+  44% { transform: rotate(calc(var(--deg, 0deg) + 16deg)); }
+  56% { transform: rotate(calc(var(--deg, 0deg) - 8deg)); }
+  66%, 100% { transform: rotate(var(--deg, 0deg)); }
+}
+@keyframes maDirHit { 0%, 60% { opacity: .35; } 70%, 100% { opacity: 1; } }
+@keyframes maDirArrow { 0%, 100% { transform: translateY(6px); opacity: .5; } 50% { transform: translateY(-7px); opacity: 1; } }
+
+/* digits／letters：每個字依 animation-delay 逐一冒出，停留後淡出再重來 */
+.ma-dig { transform-origin: center; animation: maDig 5s ease-out infinite backwards; }
+.ma-let-line { transform-origin: left center; animation: maLetLine 5s ease-out infinite backwards; }
+@keyframes maDig { 0% { opacity: 0; transform: translateY(10px) scale(.6); } 6% { opacity: 1; transform: none; } 84% { opacity: 1; transform: none; } 92%, 100% { opacity: 0; transform: none; } }
+@keyframes maLetLine { 0% { opacity: 0; transform: scaleX(0); } 10% { opacity: 1; transform: scaleX(1); } 84% { opacity: 1; transform: scaleX(1); } 92%, 100% { opacity: 0; transform: scaleX(1); } }
 
 /* 系統設定「減少動態效果」：停在完成畫面，不播放 */
 @media (prefers-reduced-motion: reduce) {

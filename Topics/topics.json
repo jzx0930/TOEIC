@@ -25,18 +25,18 @@
     "desc": "January 到 December，含縮寫與介系詞用法。",
     "tip": "月份第一個字母一定大寫。只有月份／年份用 in（in March）；有確切日期用 on（on March 5th）。多益聽力常考日期，縮寫也要認得。",
     "items": [
-      {"word": "January", "kk": "[ˈdʒænjuˌɛrɪ]", "translation": "一月", "part_of_speech": "n.", "note": "縮寫 Jan.。in January（在一月）、on January 1st（一月一日）。第一季 Q1＝January～March。"},
-      {"word": "February", "kk": "[ˈfɛbruˌɛrɪ]", "translation": "二月", "part_of_speech": "n.", "note": "縮寫 Feb.。拼字注意中間的 r（Feb-ru-ary）；口語常唸成 [ˈfɛbjuˌɛrɪ]。"},
-      {"word": "March", "kk": "[mɑrtʃ]", "translation": "三月", "part_of_speech": "n.", "note": "縮寫 Mar.。小寫 march 是「行進、遊行」。第一季最後一個月，常見 by the end of March（三月底前）。"},
-      {"word": "April", "kk": "[ˈeprəl]", "translation": "四月", "part_of_speech": "n.", "note": "縮寫 Apr.。第二季 Q2＝April～June。"},
-      {"word": "May", "kk": "[me]", "translation": "五月", "part_of_speech": "n.", "note": "沒有縮寫。小寫 may 是助動詞「可能、可以」，聽力靠前後文分辨。"},
-      {"word": "June", "kk": "[dʒun]", "translation": "六月", "part_of_speech": "n.", "note": "縮寫 Jun.。聽力易與 July 混淆：June 一個音節，July 重音在後。"},
-      {"word": "July", "kk": "[dʒuˈlaɪ]", "translation": "七月", "part_of_speech": "n.", "note": "縮寫 Jul.。重音在第二音節。第三季 Q3＝July～September。"},
-      {"word": "August", "kk": "[ˈɔgəst]", "translation": "八月", "part_of_speech": "n.", "note": "縮寫 Aug.。重音在第一音節。"},
-      {"word": "September", "kk": "[sɛpˈtɛmbɚ]", "translation": "九月", "part_of_speech": "n.", "note": "縮寫 Sep. 或 Sept.。"},
-      {"word": "October", "kk": "[ɑkˈtobɚ]", "translation": "十月", "part_of_speech": "n.", "note": "縮寫 Oct.。第四季 Q4＝October～December。"},
-      {"word": "November", "kk": "[noˈvɛmbɚ]", "translation": "十一月", "part_of_speech": "n.", "note": "縮寫 Nov.。"},
-      {"word": "December", "kk": "[dɪˈsɛmbɚ]", "translation": "十二月", "part_of_speech": "n.", "note": "縮寫 Dec.。year-end（年終）相關：year-end sale（年終特賣）、fiscal year（會計年度）。"}
+      {"word": "January", "kk": "[ˈdʒænjuˌɛrɪ]", "translation": "一月", "part_of_speech": "n.", "note": "縮寫 Jan.。in January（在一月）、on January 1st（一月一日）。第一季 Q1＝January～March。", "anim": "month:1:JAN", "ex": "in January", "exZh": "在一月（第 1 季）"},
+      {"word": "February", "kk": "[ˈfɛbruˌɛrɪ]", "translation": "二月", "part_of_speech": "n.", "note": "縮寫 Feb.。拼字注意中間的 r（Feb-ru-ary）；口語常唸成 [ˈfɛbjuˌɛrɪ]。", "anim": "month:2:FEB", "ex": "in February", "exZh": "在二月（第 1 季）"},
+      {"word": "March", "kk": "[mɑrtʃ]", "translation": "三月", "part_of_speech": "n.", "note": "縮寫 Mar.。小寫 march 是「行進、遊行」。第一季最後一個月，常見 by the end of March（三月底前）。", "anim": "month:3:MAR", "ex": "in March", "exZh": "在三月（第 1 季）"},
+      {"word": "April", "kk": "[ˈeprəl]", "translation": "四月", "part_of_speech": "n.", "note": "縮寫 Apr.。第二季 Q2＝April～June。", "anim": "month:4:APR", "ex": "in April", "exZh": "在四月（第 2 季）"},
+      {"word": "May", "kk": "[me]", "translation": "五月", "part_of_speech": "n.", "note": "沒有縮寫。小寫 may 是助動詞「可能、可以」，聽力靠前後文分辨。", "anim": "month:5:MAY", "ex": "in May", "exZh": "在五月（第 2 季）"},
+      {"word": "June", "kk": "[dʒun]", "translation": "六月", "part_of_speech": "n.", "note": "縮寫 Jun.。聽力易與 July 混淆：June 一個音節，July 重音在後。", "anim": "month:6:JUN", "ex": "in June", "exZh": "在六月（第 2 季）"},
+      {"word": "July", "kk": "[dʒuˈlaɪ]", "translation": "七月", "part_of_speech": "n.", "note": "縮寫 Jul.。重音在第二音節。第三季 Q3＝July～September。", "anim": "month:7:JUL", "ex": "in July", "exZh": "在七月（第 3 季）"},
+      {"word": "August", "kk": "[ˈɔgəst]", "translation": "八月", "part_of_speech": "n.", "note": "縮寫 Aug.。重音在第一音節。", "anim": "month:8:AUG", "ex": "in August", "exZh": "在八月（第 3 季）"},
+      {"word": "September", "kk": "[sɛpˈtɛmbɚ]", "translation": "九月", "part_of_speech": "n.", "note": "縮寫 Sep. 或 Sept.。", "anim": "month:9:SEP", "ex": "in September", "exZh": "在九月（第 3 季）"},
+      {"word": "October", "kk": "[ɑkˈtobɚ]", "translation": "十月", "part_of_speech": "n.", "note": "縮寫 Oct.。第四季 Q4＝October～December。", "anim": "month:10:OCT", "ex": "in October", "exZh": "在十月（第 4 季）"},
+      {"word": "November", "kk": "[noˈvɛmbɚ]", "translation": "十一月", "part_of_speech": "n.", "note": "縮寫 Nov.。", "anim": "month:11:NOV", "ex": "in November", "exZh": "在十一月（第 4 季）"},
+      {"word": "December", "kk": "[dɪˈsɛmbɚ]", "translation": "十二月", "part_of_speech": "n.", "note": "縮寫 Dec.。year-end（年終）相關：year-end sale（年終特賣）、fiscal year（會計年度）。", "anim": "month:12:DEC", "ex": "in December", "exZh": "在十二月（第 4 季）"}
     ]
   },
   {
@@ -46,10 +46,10 @@
     "desc": "east、south、west、north 與延伸用法。",
     "tip": "英文習慣說 north, south, east, west。複合方位「南北在前」：northeast 東北、southeast 東南、northwest 西北、southwest 西南（和中文順序相反）。",
     "items": [
-      {"word": "east", "kk": "[ist]", "translation": "東方;東邊的;向東", "part_of_speech": "n. / adj. / adv.", "note": "形容詞另有 eastern（東部的）。in the east of（在…境內的東部）、to the east of（在…以東）、on the east side（在東側）、head east（往東走）。"},
-      {"word": "south", "kk": "[saʊθ]", "translation": "南方;南邊的;向南", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 southern [ˈsʌðɚn]（南部的，母音不同要注意）。southbound（南下的）：southbound train。"},
-      {"word": "west", "kk": "[wɛst]", "translation": "西方;西邊的;向西", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 western（西部的、西方的）。at the west side of the building（在大樓西側）、the west entrance（西側入口）。"},
-      {"word": "north", "kk": "[nɔrθ]", "translation": "北方;北邊的;向北", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 northern [ˈnɔrðɚn]（北部的）。northbound（北上的）、due north（正北方）。"}
+      {"word": "east", "kk": "[ist]", "translation": "東方;東邊的;向東", "part_of_speech": "n. / adj. / adv.", "note": "形容詞另有 eastern（東部的）。in the east of（在…境內的東部）、to the east of（在…以東）、on the east side（在東側）、head east（往東走）。", "anim": "compass:90:E", "ex": "head east", "exZh": "往東走"},
+      {"word": "south", "kk": "[saʊθ]", "translation": "南方;南邊的;向南", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 southern [ˈsʌðɚn]（南部的，母音不同要注意）。southbound（南下的）：southbound train。", "anim": "compass:180:S", "ex": "the south entrance", "exZh": "南側入口"},
+      {"word": "west", "kk": "[wɛst]", "translation": "西方;西邊的;向西", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 western（西部的、西方的）。at the west side of the building（在大樓西側）、the west entrance（西側入口）。", "anim": "compass:270:W", "ex": "on the west side", "exZh": "在西側"},
+      {"word": "north", "kk": "[nɔrθ]", "translation": "北方;北邊的;向北", "part_of_speech": "n. / adj. / adv.", "note": "形容詞 northern [ˈnɔrðɚn]（北部的）。northbound（北上的）、due north（正北方）。", "anim": "compass:360:N", "ex": "due north", "exZh": "正北方"}
     ]
   },
   {
@@ -59,12 +59,12 @@
     "desc": "ten 到 million，含中英文位數換算。",
     "tip": "中文四位一數（萬、億），英文三位一撇（thousand、million、billion）。所以「萬」沒有單一個字：1 萬＝ten thousand、10 萬＝one hundred thousand、100 萬＝one million。前面有數字時單位不加 s：two hundred、three thousand。",
     "items": [
-      {"word": "ten", "kk": "[tɛn]", "translation": "十（10）", "part_of_speech": "num.", "note": "tens of（數十個）。ten percent（百分之十）。序數 tenth（第十、十分之一）。"},
-      {"word": "hundred", "kk": "[ˈhʌndrəd]", "translation": "百（100）", "part_of_speech": "num.", "note": "one／a hundred。前有數字不加 s：two hundred。hundreds of（數以百計的）才加 s。百位後常接 and：two hundred (and) fifty。"},
-      {"word": "thousand", "kk": "[ˈθaʊzənd]", "translation": "千（1,000）", "part_of_speech": "num.", "note": "three thousand（三千，不加 s）、thousands of（數以千計的）。口語／商務常寫 K：50K＝fifty thousand。"},
-      {"word": "ten thousand", "kk": "[tɛn ˈθaʊzənd]", "translation": "萬（10,000）", "part_of_speech": "num.", "note": "英文沒有「萬」這個單位，用「幾個千」來說：5 萬＝fifty thousand、8 萬 5 千＝eighty-five thousand。tens of thousands of（數萬的）。"},
-      {"word": "hundred thousand", "kk": "[ˈhʌndrəd ˈθaʊzənd]", "translation": "十萬（100,000）", "part_of_speech": "num.", "note": "完整說法 one／a hundred thousand。30 萬＝three hundred thousand、53 萬＝five hundred (and) thirty thousand。hundreds of thousands of（數十萬的）。"},
-      {"word": "million", "kk": "[ˈmɪljən]", "translation": "百萬（1,000,000）", "part_of_speech": "num.", "note": "two million（兩百萬，不加 s）、millions of（數以百萬計的）。1 千萬＝ten million、1 億＝one hundred million、10 億＝one billion。商務縮寫 M：$2M。"}
+      {"word": "ten", "kk": "[tɛn]", "translation": "十（10）", "part_of_speech": "num.", "note": "tens of（數十個）。ten percent（百分之十）。序數 tenth（第十、十分之一）。", "ex": "10 = ten", "exZh": "十", "anim": "digits:10"},
+      {"word": "hundred", "kk": "[ˈhʌndrəd]", "translation": "百（100）", "part_of_speech": "num.", "note": "one／a hundred。前有數字不加 s：two hundred。hundreds of（數以百計的）才加 s。百位後常接 and：two hundred (and) fifty。", "ex": "100 = one hundred", "exZh": "一百", "anim": "digits:100"},
+      {"word": "thousand", "kk": "[ˈθaʊzənd]", "translation": "千（1,000）", "part_of_speech": "num.", "note": "three thousand（三千，不加 s）、thousands of（數以千計的）。口語／商務常寫 K：50K＝fifty thousand。", "ex": "1,000 = one thousand", "exZh": "一千", "anim": "digits:1,000"},
+      {"word": "ten thousand", "kk": "[tɛn ˈθaʊzənd]", "translation": "萬（10,000）", "part_of_speech": "num.", "note": "英文沒有「萬」這個單位，用「幾個千」來說：5 萬＝fifty thousand、8 萬 5 千＝eighty-five thousand。tens of thousands of（數萬的）。", "ex": "10,000 = ten thousand", "exZh": "一萬", "anim": "digits:10,000"},
+      {"word": "hundred thousand", "kk": "[ˈhʌndrəd ˈθaʊzənd]", "translation": "十萬（100,000）", "part_of_speech": "num.", "note": "完整說法 one／a hundred thousand。30 萬＝three hundred thousand、53 萬＝five hundred (and) thirty thousand。hundreds of thousands of（數十萬的）。", "ex": "100,000 = one hundred thousand", "exZh": "十萬", "anim": "digits:100,000"},
+      {"word": "million", "kk": "[ˈmɪljən]", "translation": "百萬（1,000,000）", "part_of_speech": "num.", "note": "two million（兩百萬，不加 s）、millions of（數以百萬計的）。1 千萬＝ten million、1 億＝one hundred million、10 億＝one billion。商務縮寫 M：$2M。", "ex": "1,000,000 = one million", "exZh": "一百萬", "anim": "digits:1,000,000"}
     ]
   }
 ]
