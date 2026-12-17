@@ -35,8 +35,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="stylesheet" href="index.css?v=104"><!-- 外部樣式表（?v=104 為破快取版本號） -->
-<script defer src="index.js?v=104"></script><!-- 通用 UI 腳本；defer = 等 HTML 解析完才執行 -->
+<link rel="stylesheet" href="index.css?v=105"><!-- 外部樣式表（?v=105 為破快取版本號） -->
+<script defer src="index.js?v=105"></script><!-- 通用 UI 腳本；defer = 等 HTML 解析完才執行 -->
 
 </head>
 
@@ -1241,7 +1241,7 @@ function switchTab(tab) {
 }
 
 // ========================= 主題卡片分頁：卡片選單 → 點進去看該主題 =========================
-// 資料來源 Topics/topics.json：[{ id, icon, title, desc, tip?, items:[{word,kk,translation,part_of_speech,note}] }]
+// 資料來源 Topics/topics.json：[{ id, icon, title, desc, tip?, items:[{word,kk,translation,part_of_speech,note, anim?,ex?,exZh?}] }]
 // 要新增主題：在 topics.json 多加一個物件即可，不用改程式。
 let topicsLoaded = false; // 是否已載入過主題資料
 let topicsData = [];      // 所有主題
@@ -1326,10 +1326,94 @@ function openTopic(i) {
 
     const row = document.createElement("div");
     row.className = "topic-cards"; // 不用 .content-row，避免被單字分頁的搜尋／折疊邏輯影響
-    (t.items || []).forEach(it => row.appendChild(buildWordCard(it)));
+    (t.items || []).forEach(it => {
+        const card = buildWordCard(it);
+        // 有設 anim 的單字：在字卡內（中文下方、發音鈕上方）放一個示意小動畫
+        const anim = buildMiniAnim(it);
+        if (anim) card.insertBefore(anim, card.querySelector(".button-group"));
+        row.appendChild(card);
+    });
     box.appendChild(row);
 
     document.getElementById("tab-topics").scrollIntoView({ block: "start" });
+}
+
+// ---------- 字卡內的小動畫（只用在主題卡片分頁） ----------
+// topics.json 的單字加 "anim": "<名稱>" 就會在該字卡內顯示對應的小動畫；
+// 另可選填 ex（英文搭配例）、exZh（中文）當動畫下方的中英對照說明。
+// 圖都是自己畫的 SVG，動作寫在 index.css 的 .ma-* keyframes。要加新動畫＝這裡加一段 SVG＋CSS 加 keyframes。
+const TOPIC_ANIMS = {
+    // 加快：包裹先慢慢走，接著加速衝出去（加速時才出現速度線）
+    expedite: `<line class="s d" x1="10" y1="80" x2="230" y2="80"/>
+        <g class="ma-exp">
+            <g class="ma-exp-lines"><line class="s" x1="-36" y1="50" x2="-8" y2="50"/><line class="s" x1="-26" y1="60" x2="-8" y2="60"/><line class="s" x1="-42" y1="70" x2="-8" y2="70"/></g>
+            <rect class="s" x="0" y="42" width="40" height="36" rx="3"/>
+            <line class="s sy" x1="20" y1="42" x2="20" y2="78"/><line class="s sy" x1="0" y1="56" x2="40" y2="56"/>
+        </g>`,
+    // 翻新：滾筒把舊牆刷成新的
+    renovation: `<rect class="fd" x="50" y="22" width="140" height="56" rx="3"/>
+        <path class="s d" d="M72 22l8 14-6 12"/><path class="s d" d="M150 78l-6-14 8-9"/><path class="s d" d="M112 22l-4 10"/>
+        <rect class="f ma-ren-paint" x="50" y="22" width="140" height="56" rx="3"/>
+        <g class="ma-ren-roller"><rect class="w" x="44" y="17" width="11" height="66" rx="5"/><line class="s sw" x1="49.5" y1="83" x2="49.5" y2="93"/></g>
+        <path class="y ma-ren-spark" d="M206 12l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z"/>`,
+    // 大量的：其中一根長條長得特別高
+    substantial: `<line class="s d" x1="30" y1="82" x2="210" y2="82"/>
+        <rect class="fd" x="48" y="66" width="26" height="16"/><rect class="fd" x="86" y="62" width="26" height="20"/><rect class="fd" x="124" y="64" width="26" height="18"/>
+        <rect class="f ma-sub-big" x="162" y="18" width="30" height="64"/>
+        <path class="y ma-sub-up" d="M177 2l8 11h-16z"/>`,
+    // 指定：指標移動後落在其中一格，那一格被選定
+    designate: `<rect class="s d" x="30" y="46" width="34" height="34" rx="4"/><rect class="s d" x="80" y="46" width="34" height="34" rx="4"/>
+        <rect class="s d" x="130" y="46" width="34" height="34" rx="4"/><rect class="s d" x="180" y="46" width="34" height="34" rx="4"/>
+        <rect class="f ma-des-hit" x="130" y="46" width="34" height="34" rx="4"/>
+        <path class="s sk ma-des-hit" d="M138 63l7 7 12-14"/>
+        <path class="y ma-des-pin" d="M38 16h18l-9 16z"/>`,
+    // 先決條件：要先完成 1，箭頭才會通到 2
+    prerequisite: `<circle class="ma-pre-1" cx="56" cy="48" r="19"/><circle class="s" cx="56" cy="48" r="19"/><text class="t" x="56" y="55">1</text>
+        <line class="s d" x1="82" y1="48" x2="152" y2="48"/><line class="s ma-pre-line" x1="82" y1="48" x2="152" y2="48"/>
+        <path class="s ma-pre-head" d="M145 40l9 8-9 8"/>
+        <circle class="s d" cx="184" cy="48" r="19"/><circle class="s ma-pre-2" cx="184" cy="48" r="19"/><text class="t" x="184" y="55">2</text>`,
+    // 機密的：文件內容被遮住，鎖頭扣上
+    confidential: `<rect class="s" x="66" y="10" width="66" height="76" rx="4"/>
+        <line class="s d" x1="76" y1="26" x2="122" y2="26"/><line class="s d" x1="76" y1="40" x2="122" y2="40"/><line class="s d" x1="76" y1="54" x2="122" y2="54"/><line class="s d" x1="76" y1="68" x2="104" y2="68"/>
+        <rect class="f ma-con-b1" x="74" y="21" width="50" height="10"/><rect class="f ma-con-b2" x="74" y="35" width="50" height="10"/><rect class="f ma-con-b3" x="74" y="49" width="50" height="10"/>
+        <path class="s sy ma-con-shackle" d="M151 60v-9a10 10 0 0 1 20 0v9"/>
+        <rect class="y" x="145" y="60" width="32" height="24" rx="3"/><circle class="k" cx="161" cy="71" r="3.2"/>`,
+    // 商品：貨架上的商品一件件上架，旁邊掛著價格牌
+    merchandise: `<line class="s" x1="30" y1="74" x2="178" y2="74"/><line class="s d" x1="38" y1="74" x2="38" y2="90"/><line class="s d" x1="170" y1="74" x2="170" y2="90"/>
+        <g class="ma-mer-1"><rect class="s" x="44" y="46" width="30" height="27" rx="2"/><line class="s" x1="44" y1="56" x2="74" y2="56"/></g>
+        <g class="ma-mer-2"><path class="s" d="M92 73V50l5-7v-9h8v9l5 7v23z"/></g>
+        <g class="ma-mer-3"><rect class="s" x="128" y="48" width="30" height="25" rx="2"/><path class="s" d="M136 48v-5a7 7 0 0 1 14 0v5"/></g>
+        <g class="ma-mer-tag"><path class="y" d="M192 30h24l9 10-9 10h-24z"/><circle class="k" cx="199" cy="40" r="2.8"/></g>`,
+    // 定期地：指針一圈圈轉，時間軸上每隔固定間隔亮一次
+    periodically: `<circle class="s" cx="54" cy="48" r="30"/><circle class="f" cx="54" cy="48" r="3"/>
+        <line class="s sy ma-per-hand" x1="54" y1="48" x2="54" y2="25"/>
+        <line class="s d" x1="104" y1="48" x2="226" y2="48"/>
+        <circle class="ma-per-dot p1" cx="118" cy="48" r="7"/><circle class="ma-per-dot p2" cx="150" cy="48" r="7"/>
+        <circle class="ma-per-dot p3" cx="182" cy="48" r="7"/><circle class="ma-per-dot p4" cx="214" cy="48" r="7"/>`,
+    // 取回：文件從遠處被拿回資料夾
+    retrieve: `<path class="s" d="M24 32h20l7 8h31v40H24z"/>
+        <circle class="s d dash" cx="196" cy="58" r="17"/>
+        <path class="s d ma-ret-arc" d="M196 34C172 6 108 6 86 30"/><path class="s d" d="M86 30l1-12M86 30l12-2"/>
+        <g class="ma-ret-doc"><rect class="k sy s" x="42" y="46" width="22" height="28" rx="2"/><line class="s sy" x1="47" y1="55" x2="59" y2="55"/><line class="s sy" x1="47" y1="63" x2="59" y2="63"/></g>`,
+    // 誘因、獎勵：為了頂端的獎勵一階一階往上跳
+    incentive: `<path class="s d" d="M30 84h40V66h40V48h40V30h44"/>
+        <circle class="f ma-inc-ball" cx="50" cy="76" r="7"/>
+        <g transform="translate(210 16)"><path class="y ma-inc-star" d="M0-11L2.7-3.7 10.5-3.4 4.4 1.4 6.5 8.9 0 4.6-6.5 8.9-4.4 1.4-10.5-3.4-2.7-3.7z"/></g>`,
+};
+
+// 依單字的 anim 欄產生小動畫區塊；沒有對應動畫就回傳 null
+function buildMiniAnim(it) {
+    const svg = TOPIC_ANIMS[it.anim];
+    if (!svg) return null;
+    const box = document.createElement("div");
+    box.className = "mini-anim";
+    box.innerHTML = `<svg viewBox="0 0 240 96" role="img" aria-hidden="true">${svg}</svg>` +
+        (it.ex ? `<div class="mini-anim-cap"><span class="mini-anim-en"></span><span class="mini-anim-zh"></span></div>` : "");
+    if (it.ex) {
+        box.querySelector(".mini-anim-en").textContent = it.ex;
+        box.querySelector(".mini-anim-zh").textContent = it.exZh || "";
+    }
+    return box;
 }
 
 // ========================= 發音分頁：KK 音標一覽表 =========================

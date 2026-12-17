@@ -2469,3 +2469,138 @@ h3 {
   .topic-title { font-size: 15px; }
   .topic-desc { font-size: 12px; }
 }
+
+/* ---------- 字卡內的小動畫（只出現在主題卡片分頁；SVG 在 index.html 的 TOPIC_ANIMS） ---------- */
+.mini-anim {
+  margin: 12px 0 4px;
+  padding: 8px 8px 6px;
+  background: #070707;
+  border: 1px solid var(--border-dark);
+  border-radius: 10px;
+}
+.mini-anim svg {
+  display: block;
+  width: 100%;
+  height: 96px;
+  overflow: hidden;
+}
+/* 中英對照說明：英文搭配例（黃）＋中文（灰） */
+.mini-anim-cap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 10px;
+  margin-top: 4px;
+  text-align: center;
+  line-height: 1.5;
+}
+.mini-anim-en { color: var(--yellow); font-size: 14px; font-weight: 700; }
+.mini-anim-zh { color: var(--text-gray); font-size: 13px; }
+
+/* SVG 共用畫筆：s=線條、d=暗色線、sy=黃線、sw=白線、sk=黑線、f=綠色填滿、fd=暗色填滿、y=黃、w=白、k=黑、t=數字 */
+.mini-anim .s { fill: none; stroke: var(--bright-green); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.mini-anim .s.d { stroke: #555; }
+.mini-anim .s.sy { stroke: var(--yellow); }
+.mini-anim .s.sw { stroke: var(--text-white); }
+.mini-anim .s.sk { stroke: #000; stroke-width: 3; }
+.mini-anim .s.dash { stroke-dasharray: 4 6; }
+.mini-anim .f { fill: var(--bright-green); }
+.mini-anim .fd { fill: #2b2b2b; }
+.mini-anim .y { fill: var(--yellow); }
+.mini-anim .w { fill: var(--text-white); }
+.mini-anim .k { fill: #000; }
+.mini-anim .t { fill: var(--text-white); font-size: 20px; font-weight: 700; text-anchor: middle; font-family: Arial, sans-serif; }
+/* 會縮放／旋轉的元件：以自己的外框為基準 */
+.mini-anim [class*="ma-"] { transform-box: fill-box; }
+
+/* expedite：包裹先慢慢移動，再加速衝出畫面；速度線只在加速時出現 */
+.ma-exp { animation: maExp 2.4s linear infinite; }
+.ma-exp-lines { animation: maExpLines 2.4s linear infinite; }
+@keyframes maExp {
+  0% { transform: translateX(14px); animation-timing-function: linear; }
+  45% { transform: translateX(46px); animation-timing-function: cubic-bezier(.5, 0, .9, .5); }
+  85%, 100% { transform: translateX(300px); }
+}
+@keyframes maExpLines { 0%, 45% { opacity: 0; } 55%, 100% { opacity: 1; } }
+
+/* renovation：綠色新漆由左往右蓋過舊牆，滾筒同步移動，刷完冒出亮光 */
+.ma-ren-paint { transform-origin: left center; animation: maRenPaint 3.2s ease-in-out infinite; }
+.ma-ren-roller { animation: maRenRoller 3.2s ease-in-out infinite; }
+.ma-ren-spark { transform-origin: center; animation: maRenSpark 3.2s ease-in-out infinite; }
+@keyframes maRenPaint { 0%, 6% { transform: scaleX(0); } 66%, 100% { transform: scaleX(1); } }
+@keyframes maRenRoller { 0%, 6% { transform: translateX(0); } 66%, 100% { transform: translateX(140px); } }
+@keyframes maRenSpark { 0%, 66% { opacity: 0; transform: scale(.2); } 78% { opacity: 1; transform: scale(1.2); } 90%, 100% { opacity: 1; transform: scale(1); } }
+
+/* substantial：最右邊的長條大幅長高 */
+.ma-sub-big { transform-origin: center bottom; animation: maSubBig 2.8s ease-out infinite; }
+.ma-sub-up { animation: maSubUp 2.8s ease-out infinite; }
+@keyframes maSubBig { 0%, 8% { transform: scaleY(.25); } 60%, 100% { transform: scaleY(1); } }
+@keyframes maSubUp { 0%, 58% { opacity: 0; } 70%, 100% { opacity: 1; } }
+
+/* designate：指標一格格移動，最後落在第三格並選定 */
+.ma-des-pin { animation: maDesPin 3.4s ease-in-out infinite; }
+.ma-des-hit { animation: maDesHit 3.4s ease-in-out infinite; }
+@keyframes maDesPin { 0%, 12% { transform: translate(0, 0); } 28%, 38% { transform: translate(50px, 0); } 54%, 60% { transform: translate(100px, 0); } 68%, 100% { transform: translate(100px, 9px); } }
+@keyframes maDesHit { 0%, 66% { opacity: 0; } 74%, 100% { opacity: 1; } }
+
+/* prerequisite：1 先完成 → 箭頭畫過去 → 2 才亮起 */
+.ma-pre-1 { fill: var(--bright-green); animation: maPre1 3.6s ease-in-out infinite; }
+.ma-pre-line { stroke-dasharray: 70; animation: maPreLine 3.6s ease-in-out infinite; }
+.ma-pre-head { animation: maPreHead 3.6s ease-in-out infinite; }
+.ma-pre-2 { animation: maPre2 3.6s ease-in-out infinite; }
+@keyframes maPre1 { 0%, 8% { fill-opacity: 0; } 22%, 100% { fill-opacity: .4; } }
+@keyframes maPreLine { 0%, 26% { stroke-dashoffset: 70; } 52%, 100% { stroke-dashoffset: 0; } }
+@keyframes maPreHead { 0%, 50% { opacity: 0; } 58%, 100% { opacity: 1; } }
+@keyframes maPre2 { 0%, 60% { opacity: 0; } 72%, 100% { opacity: 1; } }
+
+/* confidential：三行內容依序被遮住，鎖頭扣上 */
+.ma-con-b1, .ma-con-b2, .ma-con-b3 { transform-origin: left center; }
+.ma-con-b1 { animation: maConB1 3.6s ease-in-out infinite; }
+.ma-con-b2 { animation: maConB2 3.6s ease-in-out infinite; }
+.ma-con-b3 { animation: maConB3 3.6s ease-in-out infinite; }
+.ma-con-shackle { animation: maConLock 3.6s ease-in-out infinite; }
+@keyframes maConB1 { 0%, 5% { transform: scaleX(0); } 20%, 100% { transform: scaleX(1); } }
+@keyframes maConB2 { 0%, 20% { transform: scaleX(0); } 35%, 100% { transform: scaleX(1); } }
+@keyframes maConB3 { 0%, 35% { transform: scaleX(0); } 50%, 100% { transform: scaleX(1); } }
+@keyframes maConLock { 0%, 56% { transform: translateY(-8px); } 66%, 100% { transform: translateY(0); } }
+
+/* merchandise：商品一件件上架，價格牌輕輕擺動 */
+.ma-mer-1, .ma-mer-2, .ma-mer-3 { transform-origin: center bottom; }
+.ma-mer-1 { animation: maMer1 3.4s ease-out infinite; }
+.ma-mer-2 { animation: maMer2 3.4s ease-out infinite; }
+.ma-mer-3 { animation: maMer3 3.4s ease-out infinite; }
+.ma-mer-tag { transform-origin: left center; animation: maMerTag 1.7s ease-in-out infinite alternate; }
+@keyframes maMer1 { 0%, 4% { transform: scale(0); } 14% { transform: scale(1.12); } 18%, 100% { transform: scale(1); } }
+@keyframes maMer2 { 0%, 22% { transform: scale(0); } 32% { transform: scale(1.12); } 36%, 100% { transform: scale(1); } }
+@keyframes maMer3 { 0%, 40% { transform: scale(0); } 50% { transform: scale(1.12); } 54%, 100% { transform: scale(1); } }
+@keyframes maMerTag { 0% { transform: rotate(-9deg); } 100% { transform: rotate(9deg); } }
+
+/* periodically：指針每 4 秒轉一圈，四個點每隔 1 秒輪流亮一次 */
+.ma-per-hand { transform-origin: center bottom; animation: maPerHand 4s linear infinite; }
+.ma-per-dot { fill: #3a3a3a; transform-origin: center; animation: maPerDot 4s linear infinite; }
+.ma-per-dot.p2 { animation-delay: -3s; }
+.ma-per-dot.p3 { animation-delay: -2s; }
+.ma-per-dot.p4 { animation-delay: -1s; }
+@keyframes maPerHand { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+@keyframes maPerDot { 0% { fill: var(--bright-green); transform: scale(1.35); } 18% { fill: var(--bright-green); transform: scale(1); } 25%, 100% { fill: #3a3a3a; transform: scale(1); } }
+
+/* retrieve：文件沿著弧線從右邊被拿回左邊的資料夾 */
+.ma-ret-doc { animation: maRetDoc 3.2s ease-in-out infinite; }
+.ma-ret-arc { stroke-dasharray: 140; animation: maRetArc 3.2s ease-in-out infinite; }
+@keyframes maRetDoc { 0%, 14% { transform: translate(142px, -2px); opacity: .45; } 40% { transform: translate(72px, -22px); opacity: 1; } 68%, 100% { transform: translate(0, 0); opacity: 1; } }
+@keyframes maRetArc { 0%, 10% { stroke-dashoffset: 140; } 62%, 100% { stroke-dashoffset: 0; } }
+
+/* incentive：小球一階階往上跳向頂端的星星，星星閃爍 */
+.ma-inc-ball { animation: maIncBall 3.2s ease-in-out infinite; }
+.ma-inc-star { transform-origin: center; animation: maIncStar .9s ease-in-out infinite alternate; }
+@keyframes maIncBall {
+  0%, 8% { transform: translate(0, 0); } 18% { transform: translate(20px, -32px); } 28%, 36% { transform: translate(40px, -18px); }
+  46% { transform: translate(60px, -50px); } 56%, 64% { transform: translate(80px, -36px); }
+  74% { transform: translate(100px, -68px); } 84%, 100% { transform: translate(120px, -54px); }
+}
+@keyframes maIncStar { 0% { transform: scale(.85) rotate(-8deg); } 100% { transform: scale(1.25) rotate(8deg); } }
+
+/* 系統設定「減少動態效果」：停在完成畫面，不播放 */
+@media (prefers-reduced-motion: reduce) {
+  .mini-anim [class*="ma-"] { animation: none !important; }
+}
